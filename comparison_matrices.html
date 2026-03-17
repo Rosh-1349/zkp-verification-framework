@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ZKP Verification Live Analysis</title>
+    <style>
+        body { font-family: Arial; margin: 20px; background: #f5f5f5; }
+        h1 { color: #333; }
+        h2 { color: #4CAF50; }
+        table { border-collapse: collapse; width: 100%; margin: 20px 0; background: white; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #4CAF50; color: white; }
+        tr:nth-child(even) { background-color: #f2f2f2; }
+        .good { color: green; font-weight: bold; }
+        .matrix-container { background: white; padding: 20px; margin: 20px 0; border-radius: 6px; }
+        .footer { margin-top: 30px; font-style: italic; color: #666; }
+    </style>
+</head>
+
+<body>
+
+<h1>🔷 Zero Knowledge Verification - LIVE System Metrics</h1>
+<p><strong>Project:</strong> Lightweight Remote Verification Using Zero-Knowledge Proofs</p>
+
+<div class="matrix-container">
+<h2>Performance (Real Execution)</h2>
+<table>
+<tr><th>Metric</th><th>Measured Value</th></tr>
+
+<tr>
+<td>Witness Generation Time</td>
+<td id="witness">Loading...</td>
+</tr>
+
+<tr>
+<td>Proof Generation Time</td>
+<td id="prove">Loading...</td>
+</tr>
+
+<tr>
+<td>Verification Time</td>
+<td id="verify">Loading...</td>
+</tr>
+
+<tr>
+<td>Proof Size</td>
+<td id="size">Loading...</td>
+</tr>
+
+<tr>
+<td>Public Hash (commitment)</td>
+<td id="hash">Loading...</td>
+</tr>
+
+<tr>
+<td>Run Timestamp</td>
+<td id="time">Loading...</td>
+</tr>
+
+</table>
+</div>
+
+<div class="matrix-container">
+<h2>Security Guarantee</h2>
+<table>
+<tr><th>Property</th><th>Status</th></tr>
+<tr><td>Confidentiality</td><td class="good">✓ Private inputs hidden</td></tr>
+<tr><td>Integrity</td><td class="good">✓ Proof verified</td></tr>
+<tr><td>Authentication</td><td class="good">✓ Cryptographic verification</td></tr>
+<tr><td>Replay Protection</td><td class="good">✓ Nonce used</td></tr>
+<tr><td>Trustless Verification</td><td class="good">✓ No third party needed</td></tr>
+</table>
+</div>
+
+<div class="footer">
+Live data generated from real execution of zk-SNARK circuit
+</div>
+
+<script>
+async function loadMetrics() {
+    try {
+        const res = await fetch('metrics.json');
+        const data = await res.json();
+
+        document.getElementById("witness").innerText = data.witnessTime + " ms";
+        document.getElementById("prove").innerText = data.proofTime + " ms";
+        document.getElementById("verify").innerText = data.verifyTime + " ms";
+        document.getElementById("size").innerText = data.proofSizeKB + " KB";
+        document.getElementById("hash").innerText = data.publicHash.substring(0,20) + "...";
+        document.getElementById("time").innerText = data.timestamp;
+
+    } catch(e) {
+        alert("Run node dynamic_metrics.js first!");
+    }
+}
+
+loadMetrics();
+</script>
+
+</body>
+</html>

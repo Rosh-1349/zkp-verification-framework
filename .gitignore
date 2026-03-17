@@ -1,9 +1,22 @@
+# Node modules
 node_modules/
-witness.wtns
-proof.json
-public.json
-r1cs.json
-powersOfTau*.ptau
-*.docx
-~$*
-circom/
+
+# ZKP heavy files
+*.ptau
+*.zkey
+*.wtns
+
+# Generated proof files
+proof*.json
+public*.json
+
+# Temporary / inputs
+temp_*.json
+input*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,10 @@
+{
+  "name": "IoT Temperature Sensor",
+  "description": "Tests temperature sensor readings with thresholds",
+  "functionID": "2",
+  "inputs": [25, 30, 28, 22],
+  "expectedOutputs": [35, 40, 38, 32],
+  "constraintTypes": [1, 1, 1, 1],
+  "thresholds": [50, 50, 50, 50],
+  "securityLevel": "medium"
+}

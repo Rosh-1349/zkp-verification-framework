@@ -1,0 +1,10 @@
+{
+  "name": "Railway Interlocking System",
+  "description": "Tests railway signal interlocking logic",
+  "functionID": "1",
+  "inputs": [5, 7, 3, 8],
+  "expectedOutputs": [10, 14, 6, 16],
+  "constraintTypes": [0, 0, 0, 0],
+  "thresholds": [100, 100, 100, 100],
+  "securityLevel": "critical"
+}

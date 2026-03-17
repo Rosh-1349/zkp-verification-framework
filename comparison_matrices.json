@@ -1,0 +1,52 @@
+{
+  "performance": {
+    "plonkTime": 6815.91,
+    "lightweightTime": 88.32,
+    "improvement": 77.17,
+    "constraints": "357",
+    "proofSize": 2096
+  },
+  "security": {
+    "tls": {
+      "confidentiality": true,
+      "integrity": true,
+      "authentication": true,
+      "noThirdParty": false,
+      "replay": true,
+      "maliciousComputation": false,
+      "adaptable": true,
+      "lightweight": true
+    },
+    "basePaper": {
+      "confidentiality": true,
+      "integrity": true,
+      "authentication": true,
+      "noThirdParty": true,
+      "replay": true,
+      "maliciousComputation": true,
+      "adaptable": false,
+      "lightweight": false
+    },
+    "ourWork": {
+      "confidentiality": true,
+      "integrity": true,
+      "authentication": true,
+      "noThirdParty": true,
+      "replay": true,
+      "maliciousComputation": true,
+      "adaptable": true,
+      "lightweight": true
+    }
+  },
+  "adaptability": {
+    "basePaper": [
+      "railway"
+    ],
+    "ourWork": [
+      "railway",
+      "iot",
+      "cloud",
+      "generic"
+    ]
+  }
+}

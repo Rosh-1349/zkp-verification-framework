@@ -1,0 +1,10 @@
+{
+  "name": "Cloud Service Audit",
+  "description": "Tests cloud service access logs",
+  "functionID": "3",
+  "inputs": [100, 200, 150, 175],
+  "expectedOutputs": [110, 210, 160, 185],
+  "constraintTypes": [2, 2, 2, 2],
+  "thresholds": [1000, 1000, 1000, 1000],
+  "securityLevel": "high"
+}

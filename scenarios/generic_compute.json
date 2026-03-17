@@ -1,0 +1,10 @@
+{
+  "name": "Generic Computation",
+  "description": "Tests any arithmetic function",
+  "functionID": "4",
+  "inputs": [10, 20, 30, 40],
+  "expectedOutputs": [20, 40, 60, 80],
+  "constraintTypes": [0, 1, 2, 0],
+  "thresholds": [100, 100, 100, 100],
+  "securityLevel": "low"
+}
